@@ -1,4 +1,5 @@
-const API_BASE = localStorage.getItem("apiBase") || "http://127.0.0.1:8000";
+const API_BASE_URL =
+  "https://unified-learning-progress-api-backend-iso2.onrender.com";
 const token = () => localStorage.getItem("token");
 
 const endpoints = {
