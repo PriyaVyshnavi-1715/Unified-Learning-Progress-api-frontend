@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>LMS Progress</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+  <main class="shell"><div data-sidebar></div><section class="content">
+    <div class="page-title"><div><h1>LMS Progress</h1><p>Add progress from courses, LMS portals, and learning platforms.</p></div></div>
+    <div class="toolbar"><input data-search placeholder="Search LMS platform or course"></div>
+    <div class="workspace">
+      <form class="form-panel">
+        <div class="field"><label>Platform</label><input name="platform" required></div>
+        <div class="field"><label>Course Name</label><input name="course_name" required></div>
+        <div class="field"><label>Completed Modules</label><input name="completed_modules" type="number" min="0" required></div>
+        <div class="field"><label>Total Modules</label><input name="total_modules" type="number" min="1" required></div>
+        <div class="field"><label>Score</label><input name="score" type="number" min="0" max="100"></div>
+        <div class="field"><label>Notes</label><textarea name="notes"></textarea></div>
+        <div class="alert" data-alert></div><button class="btn" type="submit">Save LMS Progress</button>
+      </form>
+      <div class="records" data-records></div>
+    </div>
+  </section></main>
+  <script src="js/app.js"></script><script>setupCrudPage("lms", renderLms);</script>
+</body>
+</html>

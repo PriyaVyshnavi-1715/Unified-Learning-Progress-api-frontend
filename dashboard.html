@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | Unified Learning Progress API</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="shell">
+    <div data-sidebar></div>
+    <section class="content">
+      <div class="page-title">
+        <div>
+          <span class="eyebrow dashboard-label">Student workspace</span>
+          <h1>Welcome, <span data-student-name>Student</span></h1>
+          <p>Your current learning progress, weak areas, and next actions.</p>
+          <div class="api-health" data-api-health>Checking API...</div>
+        </div>
+        <div class="title-actions">
+          <a class="btn ghost" href="assignments.html">Add Assignment</a>
+          <a class="btn" href="skills.html">Add Progress</a>
+        </div>
+      </div>
+      <div class="stats-grid" data-stats></div>
+      <div class="workspace">
+        <section>
+          <h2>Completion</h2>
+          <div class="records" data-progress></div>
+        </section>
+        <section>
+          <h2>Weak Areas</h2>
+          <div class="card" data-weak></div>
+          <h2>Recommendations</h2>
+          <div class="records" data-recommendations></div>
+        </section>
+      </div>
+    </section>
+  </main>
+  <script src="js/app.js"></script>
+  <script>loadDashboard();</script>
+</body>
+</html>

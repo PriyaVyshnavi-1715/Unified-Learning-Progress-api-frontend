@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Skills</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+  <main class="shell"><div data-sidebar></div><section class="content">
+    <div class="page-title"><div><h1>Skills</h1><p>Add only your real skill progress.</p></div></div>
+    <div class="toolbar"><input data-search placeholder="Search skills, category, status"></div>
+    <div class="workspace">
+      <form class="form-panel">
+        <div class="field"><label>Skill Title</label><input name="title" required></div>
+        <div class="field"><label>Category</label><input name="category" required></div>
+        <div class="field"><label>Proficiency</label><input name="proficiency" type="number" min="0" max="100" required></div>
+        <div class="field"><label>Target</label><input name="target" type="number" min="1" max="100" value="100"></div>
+        <div class="field"><label>Status</label><select name="status"><option value="not-started">Not Started</option><option value="in-progress" selected>In Progress</option><option value="completed">Completed</option></select></div>
+        <div class="field"><label><input name="weak_area" type="checkbox"> Mark as weak area</label></div>
+        <div class="field"><label>Notes</label><textarea name="notes"></textarea></div>
+        <div class="alert" data-alert></div><button class="btn" type="submit">Save Skill</button>
+      </form>
+      <div class="records" data-records></div>
+    </div>
+  </section></main>
+  <script src="js/app.js"></script><script>setupCrudPage("skills", renderSkill);</script>
+</body>
+</html>

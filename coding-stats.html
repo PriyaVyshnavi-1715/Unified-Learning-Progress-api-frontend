@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Coding Stats</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+  <main class="shell"><div data-sidebar></div><section class="content">
+    <div class="page-title"><div><h1>Coding Stats</h1><p>Connect your practice progress manually and transparently.</p></div></div>
+    <div class="toolbar"><input data-search placeholder="Search platform, topics, rating"></div>
+    <div class="workspace">
+      <form class="form-panel">
+        <div class="field"><label>Platform</label><input name="platform" required></div>
+        <div class="field"><label>Profile URL</label><input name="profile_url"></div>
+        <div class="field"><label>Problems Solved</label><input name="problems_solved" type="number" min="0" required></div>
+        <div class="field"><label>Contests Attended</label><input name="contests_attended" type="number" min="0" value="0"></div>
+        <div class="field"><label>Rating</label><input name="rating" type="number" min="0"></div>
+        <div class="field"><label>Strongest Topic</label><input name="strongest_topic"></div>
+        <div class="field"><label>Weakest Topic</label><input name="weakest_topic"></div>
+        <div class="alert" data-alert></div><button class="btn" type="submit">Save Stats</button>
+      </form>
+      <div class="records" data-records></div>
+    </div>
+  </section></main>
+  <script src="js/app.js"></script><script>setupCrudPage("coding", renderCoding);</script>
+</body>
+</html>

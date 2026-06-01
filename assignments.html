@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Assignments</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+  <main class="shell"><div data-sidebar></div><section class="content">
+    <div class="page-title"><div><h1>Assignments</h1><p>Track academic work and submission status.</p></div></div>
+    <div class="toolbar"><input data-search placeholder="Search assignments, subject, status"></div>
+    <div class="workspace">
+      <form class="form-panel">
+        <div class="field"><label>Title</label><input name="title" required></div>
+        <div class="field"><label>Subject</label><input name="subject" required></div>
+        <div class="field"><label>Due Date</label><input name="due_date" type="date" required></div>
+        <div class="field"><label>Status</label><select name="status"><option value="pending">Pending</option><option value="submitted">Submitted</option><option value="overdue">Overdue</option></select></div>
+        <div class="field"><label>Marks</label><input name="marks" type="number" min="0" max="100"></div>
+        <div class="field"><label>Notes</label><textarea name="notes"></textarea></div>
+        <div class="alert" data-alert></div><button class="btn" type="submit">Save Assignment</button>
+      </form>
+      <div class="records" data-records></div>
+    </div>
+  </section></main>
+  <script src="js/app.js"></script><script>setupCrudPage("assignments", renderAssignment);</script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register | Unified Learning Progress API</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page">
+  <main class="auth-card">
+    <a class="back-link" href="index.html">Back to home</a>
+    <h2>Create student account</h2>
+    <p>Your dashboard starts empty and grows with your own data.</p>
+    <form>
+      <div class="field"><label>Name</label><input name="name" required></div>
+      <div class="field"><label>Email</label><input name="email" type="email" required></div>
+      <div class="field">
+        <label>Password</label>
+        <div class="password-wrap">
+          <input name="password" type="password" minlength="6" required>
+          <button type="button" data-password-toggle aria-label="Show password">Show</button>
+        </div>
+      </div>
+      <div class="field"><label>Department</label><input name="department"></div>
+      <div class="field"><label>Year</label><input name="year"></div>
+      <div class="alert" data-alert></div>
+      <div class="form-status" data-status></div>
+      <button class="btn" type="submit">Register</button>
+    </form>
+    <p style="margin-top:18px">Already registered? <a href="login.html">Login</a></p>
+  </main>
+  <script src="js/app.js"></script>
+  <script>handleAuth("register");</script>
+</body>
+</html>
